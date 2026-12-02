@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 12" width="1000" height="12" fill="none">
+  <defs>
+    <linearGradient id="cyberBeam" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0B0F19" stop-opacity="0" />
+      <stop offset="20%" stop-color="#7C3AED" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1" />
+      <stop offset="80%" stop-color="#7C3AED" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5" width="1000" height="2" rx="1" fill="url(#cyberBeam)" />
+  <polygon points="500,1 506,6 500,11 494,6" fill="#00F0FF" />
+  <circle cx="500" cy="6" r="1.5" fill="#0B0F19" />
+</svg>
