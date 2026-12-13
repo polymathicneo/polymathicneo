@@ -11,7 +11,7 @@
       <img src="https://streak-stats.demolab.com?user=polymathicneo&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&timezone=Asia/Kathmandu&cache_seconds=86400" height="170" alt="GitHub streak" />
     </td>
     <td align="center" valign="middle">
-      <img src="./top-languages.svg" height="170" alt="Top languages" />
+      <img src="./Monkey D Luffy GIF.gif" height="170" alt="Monkey D. Luffy animation" />
     </td>
   </tr>
 </table>
