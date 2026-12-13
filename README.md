@@ -18,7 +18,7 @@
 
 ###
 
-<img align="right" height="170" src="https://raw.githubusercontent.com/polymathicneo/polymathicneo/main/goku-optimized-gif.gif" alt="Black Goku animation" />
+<img align="right" height="170" src="./luffy.gif" alt="Monkey D. Luffy animation" />
 
 ###
 
